@@ -8,18 +8,23 @@
             <sparkle:version>37</sparkle:version>
             <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Новое
+            <description sparkle:format="markdown"><![CDATA[## Изменения
 
 - Добавлены уведомления.
-
-## Улучшения
-
 - Обновлено ядро Hetz-261201.
-
-## Исправления
-
 - Переработан импорт подписок Xray в форматах JSON и Base64.
-]]></description>
+
+## Changes
+
+- Added notifications.
+- Updated the core to Hetz-261201.
+- Reworked Xray subscription import in JSON and Base64 formats.
+
+## 更新内容
+
+- 新增通知功能。
+- 内核已更新至 Hetz-261201。
+- 重做了 JSON 和 Base64 格式的 Xray 订阅导入。]]></description>
             <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.10.2/Letakof-mac-intel.dmg" length="35849173" type="application/octet-stream" sparkle:edSignature="GCWTXB+t6+GqFES4AuGmEWJMiDxR7ix5Oc9xwdE1DOv3InmaAo39jefcY2gzrILQfDMf5kQxuI/Ryh6/GkuQCw=="/>
         </item>
     </channel>

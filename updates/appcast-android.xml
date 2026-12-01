@@ -7,17 +7,23 @@
             <pubDate>Tue, 01 Dec 2026 19:53:28 +0300</pubDate>
             <sparkle:version>35</sparkle:version>
             <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
-            <description sparkle:format="markdown"><![CDATA[## Новое
+            <description sparkle:format="markdown"><![CDATA[## Изменения
 
 - Добавлены уведомления.
-
-## Улучшения
-
 - Обновлено ядро Hetz-261201.
+- Переработан импорт подписок Xray в форматах JSON и Base64.
 
-## Исправления
+## Changes
 
-- Переработан импорт подписок Xray в форматах JSON и Base64.]]></description>
+- Added notifications.
+- Updated the core to Hetz-261201.
+- Reworked Xray subscription import in JSON and Base64 formats.
+
+## 更新内容
+
+- 新增通知功能。
+- 内核已更新至 Hetz-261201。
+- 重做了 JSON 和 Base64 格式的 Xray 订阅导入。]]></description>
             <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.10.2/Letakof-android-arm64.apk" length="37154196" type="application/vnd.android.package-archive"/>
         </item>
         <item>

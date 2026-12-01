@@ -9,17 +9,23 @@
             <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>body{font:14px 'Segoe UI',sans-serif;margin:12px 16px;color-scheme:light dark}h3{margin:14px 0 4px;font-size:15px}ul{margin:4px 0;padding-left:22px}li{margin:3px 0}code{font-family:Consolas,monospace}</style>
-<h3>Новое</h3>
+<h3>Изменения</h3>
 <ul>
 <li>Добавлены уведомления.</li>
-</ul>
-<h3>Улучшения</h3>
-<ul>
 <li>Обновлено ядро Hetz-261201.</li>
-</ul>
-<h3>Исправления</h3>
-<ul>
 <li>Переработан импорт подписок Xray в форматах JSON и Base64.</li>
+</ul>
+<h3>Changes</h3>
+<ul>
+<li>Added notifications.</li>
+<li>Updated the core to Hetz-261201.</li>
+<li>Reworked Xray subscription import in JSON and Base64 formats.</li>
+</ul>
+<h3>更新内容</h3>
+<ul>
+<li>新增通知功能。</li>
+<li>内核已更新至 Hetz-261201。</li>
+<li>重做了 JSON 和 Base64 格式的 Xray 订阅导入。</li>
 </ul>]]></description>
             <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.10.2/Letakof-Setup-x64.exe" length="15562995" type="application/octet-stream" sparkle:edSignature="EixXKwsTIpUzJNNLVe7kQGf9gDFQvMrEHljsQXguYj4pDpKDqjJ0Hg4Vpha5lu2KdDNEFFQ5jZ9IoOGgUTyRDQ==" sparkle:installerArguments="/SILENT /SP- /NORESTART"/>
         </item>
