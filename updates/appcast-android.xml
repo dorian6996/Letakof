@@ -3,6 +3,26 @@
     <channel>
         <title>Letakof for Android</title>
         <item>
+            <title>0.10.3</title>
+            <pubDate>Wed, 02 Dec 2026 15:11:54 GMT</pubDate>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>0.10.3</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[### Изменения
+
+- Зимняя тема включается заголовком подписки `letakof-theme: winter`.
+
+### Changes
+
+- Enable the winter theme with the subscription header `letakof-theme: winter`.
+
+### 更新内容
+
+- 通过订阅响应头启用冬季主题 `letakof-theme: winter`
+
+]]></description>
+            <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.10.3/Letakof-android-arm64.apk" length="37272940" type="application/vnd.android.package-archive"/>
+        </item>
+        <item>
             <title>0.10.2</title>
             <pubDate>Tue, 01 Dec 2026 19:53:28 +0300</pubDate>
             <sparkle:version>35</sparkle:version>

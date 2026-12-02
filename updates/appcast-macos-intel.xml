@@ -3,6 +3,27 @@
     <channel>
         <title>Letakof</title>
         <item>
+            <title>0.10.3</title>
+            <pubDate>Wed, 02 Dec 2026 15:11:54 GMT</pubDate>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>0.10.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Изменения
+
+- Зимняя тема включается заголовком подписки `letakof-theme: winter`.
+
+### Changes
+
+- Enable the winter theme with the subscription header `letakof-theme: winter`.
+
+### 更新内容
+
+- 通过订阅响应头启用冬季主题 `letakof-theme: winter`
+
+]]></description>
+            <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.10.3/Letakof-mac-intel.dmg" length="36226863" type="application/octet-stream" sparkle:edSignature="7Ly6mhRs6TVZ+EaJcjno7c9RboGXsjiTKknvETc4T/9j/f3PEa6siwuJYeBXtZl5YAx3SSaDeUEZRhrD1mv0BQ=="/>
+        </item>
+        <item>
             <title>0.10.2</title>
             <pubDate>Tue, 01 Dec 2026 20:03:03 +0300</pubDate>
             <sparkle:version>37</sparkle:version>

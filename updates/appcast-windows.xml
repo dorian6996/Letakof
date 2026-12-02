@@ -3,6 +3,15 @@
     <channel>
         <title>Letakof for Windows</title>
         <item>
+            <title>0.10.3</title>
+            <pubDate>Wed, 02 Dec 2026 15:11:54 GMT</pubDate>
+            <sparkle:version>0.10.3</sparkle:version>
+            <sparkle:shortVersionString>0.10.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Изменения</h3><ul><li>Зимняя тема включается заголовком подписки <code>letakof-theme: winter</code>.</li><li>Для значка в трее сохранены отдельные индикаторы подключения.</li></ul><h3>Changes</h3><ul><li>Enable the winter theme with the subscription header <code>letakof-theme: winter</code>.</li><li>The Windows tray icon retains separate connection indicators.</li></ul><h3>更新内容</h3><ul><li>通过订阅响应头启用冬季主题 <code>letakof-theme: winter</code></li><li>Windows 系统托盘图标继续区分已连接和未连接状态。</li></ul>]]></description>
+            <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.10.3/Letakof-Setup-x64.exe" length="15930647" type="application/octet-stream" sparkle:edSignature="2OdVGv69yh4NJwyoUXVVfsc2pfyFYE507+NWbk6zTHZfpDbAZ85CcYIY8KKtCswwROWGxGX5GxRpJ0z3i55rCw==" sparkle:installerArguments="/SILENT /SP- /NORESTART"/>
+        </item>
+        <item>
             <title>0.10.2</title>
             <pubDate>Tue, 01 Dec 2026 20:03:01 +0300</pubDate>
             <sparkle:version>0.10.2</sparkle:version>
