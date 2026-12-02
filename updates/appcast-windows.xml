@@ -3,6 +3,15 @@
     <channel>
         <title>Letakof for Windows</title>
         <item>
+            <title>0.10.4</title>
+            <pubDate>Wed, 02 Dec 2026 15:34:29 GMT</pubDate>
+            <sparkle:version>0.10.4</sparkle:version>
+            <sparkle:shortVersionString>0.10.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Изменения</h3><ul><li>Исправлено отображение иконки приложения.</li></ul><h3>Changes</h3><ul><li>Fixed the app icon display.</li></ul><h3>更新内容</h3><ul><li>修复了应用图标的显示。</li></ul>]]></description>
+            <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.10.4/Letakof-Setup-x64.exe" length="14711592" type="application/octet-stream" sparkle:edSignature="Q2JG5wk9mBl4gR7bw3w7CZI1AlfOexTy6Ew3Vd1r6Blnfe4ZNlCd8oMoiHLFn+FuXxgvK+m+ZD0BVmK/UdKtCQ==" sparkle:installerArguments="/SILENT /SP- /NORESTART"/>
+        </item>
+        <item>
             <title>0.10.3</title>
             <pubDate>Wed, 02 Dec 2026 15:11:54 GMT</pubDate>
             <sparkle:version>0.10.3</sparkle:version>

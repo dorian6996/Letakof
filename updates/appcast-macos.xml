@@ -3,6 +3,27 @@
     <channel>
         <title>Letakof</title>
         <item>
+            <title>0.10.4</title>
+            <pubDate>Wed, 02 Dec 2026 15:34:29 GMT</pubDate>
+            <sparkle:version>39</sparkle:version>
+            <sparkle:shortVersionString>0.10.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### Изменения
+
+- Исправлены размер и поля иконки приложения.
+
+### Changes
+
+- Fixed the app icon size and padding.
+
+### 更新内容
+
+- 修正了应用图标的大小和留白。
+]]></description>
+            <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.10.4/Letakof-mac.dmg" length="33316392" type="application/octet-stream" sparkle:edSignature="9IXnk3424PoxiqDWt4fHcTmidws2Rz4cip1j38nKAK54YF3d+BsVVwjfoyGpKx4B+uI/UnF6Tg53zNJEWNfJAw=="/>
+        </item>
+        <item>
             <title>0.10.3</title>
             <pubDate>Wed, 02 Dec 2026 15:11:54 GMT</pubDate>
             <sparkle:version>38</sparkle:version>
