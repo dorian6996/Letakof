@@ -3,6 +3,25 @@
     <channel>
         <title>Letakof for Android</title>
         <item>
+            <title>0.10.5</title>
+            <pubDate>Fri, 04 Dec 2026 23:38:51 GMT</pubDate>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>0.10.5</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[### Улучшения
+
+- Оптимизация расхода батареи.
+
+### Changes
+
+- Battery Optimization
+
+### 更新内容
+
+- 优化电池耗电。
+]]></description>
+            <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.10.5/Letakof-android-arm64.apk" length="37242652" type="application/vnd.android.package-archive"/>
+        </item>
+        <item>
             <title>0.10.4</title>
             <pubDate>Wed, 02 Dec 2026 15:34:29 GMT</pubDate>
             <sparkle:version>37</sparkle:version>
