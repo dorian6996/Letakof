@@ -3,6 +3,35 @@
     <channel>
         <title>Letakof</title>
         <item>
+            <title>0.11.0</title>
+            <pubDate>Fri, 18 Dec 2026 19:59:26 +0300</pubDate>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Изменения
+
+- Повышена стабильность приложения.
+- Ядро обновлено до Hetz-261218.
+- Внесены небольшие правки интерфейса.
+- Исправлена работа пользовательских настроек.
+
+### Changes
+
+- Improved app stability.
+- Updated the core to Hetz-261218.
+- Made minor interface adjustments.
+- Fixed an issue with custom settings.
+
+### 更新内容
+
+- 提高了应用稳定性。
+- 将内核更新至 Hetz-261218。
+- 微调了界面。
+- 修复了自定义设置的问题。
+]]></description>
+            <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.11.0/Letakof-mac-intel.dmg" length="34098855" type="application/octet-stream" sparkle:edSignature="fYZjNBEkxiEFuirhLi/DQ5s+vrD4fiyFIwwZwB4y+82r3THCuJyzKIETNPVn0tPHC5LACfOrqbnSLjAMYzgPAg=="/>
+        </item>
+        <item>
             <title>0.10.4</title>
             <pubDate>Wed, 02 Dec 2026 15:34:29 GMT</pubDate>
             <sparkle:version>39</sparkle:version>
