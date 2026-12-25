@@ -3,6 +3,33 @@
     <channel>
         <title>Letakof for Windows</title>
         <item>
+            <title>0.12.0</title>
+            <pubDate>Sat, 26 Dec 2026 01:46:24 +0300</pubDate>
+            <sparkle:version>0.12.0</sparkle:version>
+            <sparkle:shortVersionString>0.12.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>body{font:14px 'Segoe UI',sans-serif;margin:12px 16px;color-scheme:light dark}h3{margin:14px 0 4px;font-size:15px}ul{margin:4px 0;padding-left:22px}li{margin:3px 0}code{font-family:Consolas,monospace}</style>
+<h3>Изменения</h3>
+<ul>
+<li>В новом разделе «VPN для консолей и телевизоров» можно настроить подключение этих устройств к VPN через ПК в той же локальной сети.</li>
+<li>Ядро обновлено до Hetz-261225. Улучшена совместимость с Xray 26.12.22 и Mihomo 1.19.36.</li>
+<li>Исправлены мелкие ошибки.</li>
+</ul>
+<h3>Changes</h3>
+<ul>
+<li>The new VPN for consoles and TVs section lets you connect these devices to the VPN through your PC on the same local network.</li>
+<li>Updated the core to Hetz-261225 for improved compatibility with Xray 26.12.22 and Mihomo 1.19.36.</li>
+<li>Fixed minor bugs.</li>
+</ul>
+<h3>更新内容</h3>
+<ul>
+<li>新增“游戏主机和电视 VPN”设置，可让同一局域网内的游戏主机和电视通过电脑连接 VPN。</li>
+<li>内核已更新至 Hetz-261225，改进了与 Xray 26.12.22 和 Mihomo 1.19.36 的兼容性。</li>
+<li>修复了一些小问题。</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.12.0/Letakof-Setup-x64.exe" length="15156396" type="application/octet-stream" sparkle:edSignature="g17jMh58Ik6v6ThI0gUuTUpYZbr9z1VJyjql4NvyEjKtufZ0gyhJgDZ8mxdE0GO58uvVFZ5s7BlA/9IL12XTDw==" sparkle:installerArguments="/SILENT /SP- /NORESTART"/>
+        </item>
+        <item>
             <title>0.11.0</title>
             <pubDate>Fri, 18 Dec 2026 19:59:33 +0300</pubDate>
             <sparkle:version>0.11.0</sparkle:version>

@@ -3,6 +3,33 @@
     <channel>
         <title>Letakof</title>
         <item>
+            <title>0.12.0</title>
+            <pubDate>Sat, 26 Dec 2026 01:45:09 +0300</pubDate>
+            <sparkle:version>42</sparkle:version>
+            <sparkle:shortVersionString>0.12.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### Изменения
+
+- В новом разделе «VPN для консолей и телевизоров» можно настроить подключение этих устройств к VPN через Mac в той же локальной сети.
+- Ядро обновлено до Hetz-261225. Улучшена совместимость с Xray 26.12.22 и Mihomo 1.19.36.
+- Исправлены мелкие ошибки.
+
+### Changes
+
+- The new VPN for consoles and TVs section lets you connect these devices to the VPN through your Mac on the same local network.
+- Updated the core to Hetz-261225 for improved compatibility with Xray 26.12.22 and Mihomo 1.19.36.
+- Fixed minor bugs.
+
+### 更新内容
+
+- 新增“游戏主机和电视 VPN”设置，可让同一局域网内的游戏主机和电视通过Mac连接 VPN。
+- 内核已更新至 Hetz-261225，改进了与 Xray 26.12.22 和 Mihomo 1.19.36 的兼容性。
+- 修复了一些小问题。
+]]></description>
+            <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.12.0/Letakof-mac.dmg" length="32255128" type="application/octet-stream" sparkle:edSignature="Kyv8Po5h9siv7rReRI2rIxT8v35jxDA7/EdseRsUyb/czDa824GsaNQ5L0ycQYW3C2JF4r5pzHlDcIAMDGhCBQ=="/>
+        </item>
+        <item>
             <title>0.11.0</title>
             <pubDate>Fri, 18 Dec 2026 19:59:25 +0300</pubDate>
             <sparkle:version>40</sparkle:version>
