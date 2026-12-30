@@ -6,7 +6,7 @@
 
 <p align="center">A closed-source proxy client compatible with <strong>Mihomo</strong> and <strong>Xray</strong>.</p>
 
-<p align="center">Preliminary version for Android, macOS and Windows.</p>
+<p align="center">Preliminary version for Android, macOS, Windows and LG webOS.</p>
 
 <p align="center"><strong>English</strong> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
@@ -52,6 +52,10 @@ Connecting and opening proxy groups. The “Subscription” profile, servers nam
     <td valign="top" align="center"><a href="assets/windows-en.gif"><img src="assets/windows-en.gif" alt="Letakof Windows" width="270"></a></td>
   </tr>
 </table>
+
+## LG webOS
+
+The [webOS package](https://github.com/dorian6996/Letakof/releases/latest/download/Letakof-webos.ipk) requires an ARMv7 LG TV with root access, Homebrew Channel, the `ip` utility and `/dev/net/tun`. To transfer a subscription, connect both devices to the same trusted local network. Open Settings → TV activation in Letakof on your phone and scan the QR code shown on the TV. The app checks for signed updates at startup. You can also check for updates in About.
 
 ## Releases and bug reports
 

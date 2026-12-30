@@ -1,0 +1,13 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Letakof for webOS</title>
+        <item>
+            <title>0.14.0</title>
+            <pubDate>Wed, 30 Dec 2026 22:53:19 +0300</pubDate>
+            <sparkle:version>0.14.0</sparkle:version>
+            <description sparkle:format="markdown"><![CDATA[First release.]]></description>
+            <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.14.0/Letakof-webos.ipk" length="20218750" type="application/octet-stream" sparkle:edSignature="wmoLT8xlBbbRICABu4q27W/1FIU8Bh+pj9fF2JmPXQZcq81st/OD71X8wJDOWdMncIZA0YgCF7cMMHwnEoY6Bg=="/>
+        </item>
+    </channel>
+</rss>

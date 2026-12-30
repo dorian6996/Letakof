@@ -6,7 +6,7 @@
 
 <p align="center">兼容 <strong>Mihomo</strong> 和 <strong>Xray</strong> 的闭源代理客户端。</p>
 
-<p align="center">适用于 Android、macOS 和 Windows 的预览版本。</p>
+<p align="center">适用于 Android、macOS、Windows 和 LG webOS 的预览版本。</p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <strong>简体中文</strong></p>
 
@@ -52,6 +52,10 @@ Mihomo 支持 VLESS、VMess、Trojan、Shadowsocks、Hysteria、Hysteria2、TUIC
     <td valign="top" align="center"><a href="assets/windows-en.gif"><img src="assets/windows-en.gif" alt="Letakof Windows" width="270"></a></td>
   </tr>
 </table>
+
+## LG webOS
+
+[webOS 安装包](https://github.com/dorian6996/Letakof/releases/latest/download/Letakof-webos.ipk) 适用于基于 ARMv7 的 LG 电视，需要 root 权限、Homebrew Channel、`ip` 工具和 `/dev/net/tun`。请将手机和电视连接到同一受信任的局域网。在手机上的 Letakof 中打开“设置”→“激活电视”，扫描电视屏幕上的二维码即可传送订阅。应用启动时会自动检查更新，也可在“关于”中手动检查。安装前会验证更新包的签名。
 
 ## 发行版本与问题反馈
 

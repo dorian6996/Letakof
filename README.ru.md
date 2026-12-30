@@ -6,7 +6,7 @@
 
 <p align="center">Прокси-клиент с закрытым исходным кодом, совместимый с <strong>Mihomo</strong> и <strong>Xray</strong>.</p>
 
-<p align="center">Предварительная версия для Android, macOS и Windows.</p>
+<p align="center">Предварительная версия для Android, macOS, Windows и LG webOS.</p>
 
 <p align="center"><a href="README.md">English</a> · <strong>Русский</strong> · <a href="README.zh-CN.md">简体中文</a></p>
 
@@ -52,6 +52,10 @@
     <td valign="top" align="center"><a href="assets/windows-ru.gif"><img src="assets/windows-ru.gif" alt="Letakof Windows" width="270"></a></td>
   </tr>
 </table>
+
+## LG webOS
+
+Для установки [пакета webOS](https://github.com/dorian6996/Letakof/releases/latest/download/Letakof-webos.ipk) нужен телевизор LG на ARMv7 с root-доступом, Homebrew Channel, утилитой `ip` и `/dev/net/tun`. Для передачи подписки подключите оба устройства к одной доверенной локальной сети. В Letakof на телефоне откройте «Настройки → Активация ТВ» и отсканируйте QR-код на экране телевизора. Приложение проверяет наличие обновлений при запуске и по кнопке в разделе «О приложении». Перед установкой оно проверяет подпись пакета.
 
 ## Релизы и баг-репорты
 
