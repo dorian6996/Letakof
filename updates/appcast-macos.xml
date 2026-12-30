@@ -3,6 +3,33 @@
     <channel>
         <title>Letakof</title>
         <item>
+            <title>0.14.0</title>
+            <pubDate>Wed, 30 Dec 2026 22:49:14 +0300</pubDate>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### Исправления и улучшения
+
+- Исправлена работа режима «Глобально».
+- Ядро обновлено до Hetz-261230.
+- Исправлены мелкие ошибки.
+
+### Fixes and improvements
+
+- Fixed an issue with Global mode.
+- Updated the core to Hetz-261230.
+- Fixed minor bugs.
+
+### 修复与改进
+
+- 修复了全局模式的问题。
+- 内核已更新至 Hetz-261230。
+- 修复了一些小问题。
+]]></description>
+            <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.14.0/Letakof-mac.dmg" length="32347288" type="application/octet-stream" sparkle:edSignature="htfxcvwKFvKz4AwXFAuYMlJG2ctQd1icgLvd2S69Hcxoh96077ZInnVkTLUaXB0ERHreea4Sa5np8/zOZgX0Bg=="/>
+        </item>
+        <item>
             <title>0.12.0</title>
             <pubDate>Sat, 26 Dec 2026 01:45:09 +0300</pubDate>
             <sparkle:version>42</sparkle:version>

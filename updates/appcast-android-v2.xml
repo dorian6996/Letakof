@@ -3,6 +3,30 @@
     <channel>
         <title>Letakof for Android</title>
         <item>
+            <title>0.14.0</title>
+            <pubDate>Wed, 30 Dec 2026 22:52:14 +0300</pubDate>
+            <sparkle:version>41</sparkle:version>
+            <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[### Исправления и улучшения
+
+- Исправлены ошибки передачи данных, в том числе в режиме «Глобально».
+- Ядро обновлено до Hetz-261230.
+- Исправлены мелкие ошибки.
+
+### Fixes and improvements
+
+- Fixed data transfer issues affecting Global mode and other modes.
+- Updated the core to Hetz-261230.
+- Fixed minor bugs.
+
+### 修复与改进
+
+- 修复了影响全局模式等多种模式的数据传输问题。
+- 内核已更新至 Hetz-261230。
+- 修复了一些小问题。]]></description>
+            <enclosure url="https://github.com/dorian6996/Letakof/releases/download/v0.14.0/Letakof-android-arm64.apk" length="39067979" type="application/vnd.android.package-archive"/>
+        </item>
+        <item>
             <title>0.12.0</title>
             <pubDate>Sat, 26 Dec 2026 01:46:24 +0300</pubDate>
             <sparkle:version>40</sparkle:version>
