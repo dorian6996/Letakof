@@ -55,7 +55,7 @@ Mihomo 支持 VLESS、VMess、Trojan、Shadowsocks、Hysteria、Hysteria2、TUIC
 
 ## LG webOS
 
-[webOS 安装包](https://github.com/dorian6996/Letakof/releases/latest/download/Letakof-webos.ipk) 适用于基于 ARMv7 的 LG 电视，需要 root 权限、Homebrew Channel、`ip` 工具和 `/dev/net/tun`。请将手机和电视连接到同一受信任的局域网。在手机上的 Letakof 中打开“设置”→“激活电视”，扫描电视屏幕上的二维码即可传送订阅。应用启动时会自动检查更新，也可在“关于”中手动检查。安装前会验证更新包的签名。
+[webOS 安装包](https://github.com/dorian6996/Letakof/releases/latest/download/Letakof-webos.ipk) 适用于基于 ARMv7 的 LG 电视，需要 root 权限、Homebrew Channel、`ip` 工具和 `/dev/net/tun`。请将手机和电视连接到同一受信任的局域网。在手机上的 Letakof 中打开“设置”→“电视激活”，扫描电视屏幕上的二维码即可传送订阅。应用启动时会自动检查更新，也可在“关于”中手动检查。安装前会验证更新包的签名。
 
 ## 发行版本与问题反馈
 
